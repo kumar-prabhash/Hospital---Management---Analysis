@@ -27,19 +27,19 @@ Tools & Technologies
 
   ## Dashboard Preview
 
-![Hospital Dashboard](Screenshot%20%2840%29.png)
+![Hospital Dashboard](dashboard-preview.png)
 
 ## Key Insights
 
-![Hospital Insights](Screenshot%20%2841%29.png)
+![Key Insights](key-insights.png)
 
 ## Recommendations
 
-![Hospital Recommendations](Screenshot%20%2842%29.png)
+![Recommendations](recommendations.png)
 
 ## Conclusion
 
-![Hospital Conclusion](Screenshot%20%2843%29.png)
+![Conclusion](conclusion.png)
 
 Project Objective
 
