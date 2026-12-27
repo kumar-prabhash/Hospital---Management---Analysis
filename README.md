@@ -25,6 +25,22 @@ Tools & Technologies
 - Data Visualization
 - Microsoft Excel
 
+  ## Dashboard Preview
+
+![Hospital Dashboard](Screenshot%20%2840%29.png)
+
+## Key Insights
+
+![Hospital Insights](Screenshot%20%2841%29.png)
+
+## Recommendations
+
+![Hospital Recommendations](Screenshot%20%2842%29.png)
+
+## Conclusion
+
+![Hospital Conclusion](Screenshot%20%2843%29.png)
+
 Project Objective
 
 The main objective is to analyze hospital data and present meaningful insights through interactive visualizations to support better hospital management and decision-making.
