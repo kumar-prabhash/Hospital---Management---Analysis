@@ -39,7 +39,7 @@ Tools & Technologies
 
 ## Conclusion
 
-![Conclusion](conclusion.png)
+![Conclusions](conclusions.png)
 
 Project Objective
 
